@@ -1,0 +1,12 @@
+{
+  "name": "ia-accessibility-toolkit",
+  "version": "0.1.0",
+  "description": "Simple accessibility and readability checks for AI-generated text.",
+  "type": "module",
+  "license": "MIT",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "scripts": { "demo": "node examples/check-response.js" },
+  "keywords": ["accessibility", "ai", "readability", "inclusive-design"],
+  "engines": { "node": ">=18" }
+}
